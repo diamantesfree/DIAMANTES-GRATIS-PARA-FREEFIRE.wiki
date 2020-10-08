@@ -1,0 +1,1 @@
+Welcome to the DIAMANTES-GRATIS-PARA-FREEFIRE wiki!
